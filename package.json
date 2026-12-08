@@ -164,38 +164,38 @@
       "view/title": [
         {
           "command": "skillmap.refresh",
+          "group": "navigation@6",
+          "order": 6,
+          "when": "view == skillmap-view"
+        },
+        {
+          "command": "skillmap.showLoadMatrix",
           "group": "navigation@1",
           "order": 1,
           "when": "view == skillmap-view"
         },
         {
-          "command": "skillmap.showLoadMatrix",
+          "command": "skillmap.selectRoot",
           "group": "navigation@2",
           "order": 2,
-          "when": "view == skillmap-view"
-        },
-        {
-          "command": "skillmap.selectRoot",
-          "group": "navigation@3",
-          "order": 3,
           "when": "view == skillmap-view && skillmap.multiRoot"
         },
         {
           "command": "skillmap.copyTree",
           "when": "view == skillmap-view",
-          "group": "navigation@4",
-          "order": 4
+          "group": "navigation@3",
+          "order": 3
         },
         {
           "command": "skillmap.copyVisibleTree",
           "when": "view == skillmap-view",
-          "group": "navigation@5",
-          "order": 5
+          "group": "navigation@4",
+          "order": 4
         },
         {
           "command": "skillmap.expandAll",
-          "group": "navigation@6",
-          "order": 6,
+          "group": "navigation@5",
+          "order": 5,
           "when": "view == skillmap-view"
         }
       ]
@@ -271,5 +271,5 @@
     "vscode:prepublish": "node esbuild.js --production",
     "watch": "node esbuild.js --watch"
   },
-  "version": "1.12.3"
+  "version": "1.12.4"
 }
