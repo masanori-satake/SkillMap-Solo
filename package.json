@@ -146,7 +146,7 @@
           "type": "array"
         }
       },
-      "title": "SkillMap"
+      "title": "%config.title%"
     },
     "menus": {
       "view/item/context": [
@@ -271,5 +271,5 @@
     "vscode:prepublish": "node esbuild.js --production",
     "watch": "node esbuild.js --watch"
   },
-  "version": "1.12.1"
+  "version": "1.12.2"
 }
