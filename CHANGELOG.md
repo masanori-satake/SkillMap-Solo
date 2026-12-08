@@ -1,6 +1,28 @@
-# 変更履歴 (Change Log)
+# Changelog
 
 "SkillMap-Solo" 拡張機能のすべての注目すべき変更はこのファイルに記録されます。
+
+## [1.12.3] - 2026-12-08
+
+### English
+
+- Series-consistency cleanup (no behaviour change): this changelog now
+  uses the series-standard entry format — title `# Changelog`, each
+  release written as `### English` followed by `### 日本語` — and the
+  convention is recorded in AGENTS.md. Past entries are unchanged.
+  (The README anchor check, version scripts, `engines.vscode`
+  `^1.90.0`, Workspace Trust declaration, and 512px icon already
+  matched the series standard.)
+
+### 日本語
+
+- シリーズ不統一の是正（挙動の変更なし）：本 CHANGELOG の新規
+  エントリ形式をシリーズ標準形（題名 `# Changelog`、各版の項目は
+  `### English` → `### 日本語` の順）に揃え、規約を AGENTS.md に
+  明記しました。過去エントリは変更していません。
+  （README アンカー検査・版数スクリプト、`engines.vscode`
+  `^1.90.0`、Workspace Trust 宣言、512px アイコンは既に標準どおり
+  でした。）
 
 ## [1.12.2] - 2026-12-08
 
