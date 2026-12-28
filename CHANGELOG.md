@@ -2,6 +2,16 @@
 
 "SkillMap-Solo" 拡張機能のすべての注目すべき変更はこのファイルに記録されます。
 
+## [1.12.5] - 2026-12-28
+
+### English
+
+- Added unit tests for `src/frontmatter.ts` (`parseFrontmatter`, `bodyOf`, and `countLines`). No changes to production code or runtime behavior.
+
+### 日本語
+
+- `src/frontmatter.ts`（`parseFrontmatter` / `bodyOf` / `countLines`）の単体テストを追加しました。本体コードおよび実行時の挙動に変更はありません。
+
 ## [1.12.4] - 2026-12-08
 
 ### English
